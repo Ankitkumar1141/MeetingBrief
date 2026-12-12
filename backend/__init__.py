@@ -1,0 +1,3 @@
+"""
+Meeting Summarizer — backend package.
+"""
