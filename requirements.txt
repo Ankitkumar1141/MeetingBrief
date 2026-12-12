@@ -1,0 +1,30 @@
+# Meeting Summarizer — Python 3.12 dependencies
+# Whisper also requires the ffmpeg executable on PATH.
+
+# Web framework
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+
+# File upload support for FastAPI
+python-multipart==0.0.34
+
+# Database
+sqlalchemy==2.1.10
+
+# API request and response models
+pydantic==2.14.4
+
+# ASR — OpenAI Whisper (runs locally)
+openai-whisper==20250625
+
+# LLM — Google Gemini
+google-genai==3.9.0
+
+# Frontend
+streamlit==1.68.0
+
+# HTTP client (frontend → backend)
+requests==2.34.2
+
+# Environment variable loading
+python-dotenv==1.2.4
