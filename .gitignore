@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+meeting_venv/
+
+# Environment variables — NEVER commit secrets!
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded audio files
+uploads/
+
+# Whisper model cache (downloaded on first use)
+~/.cache/whisper/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Video files
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.3[gG][pP]
+*.3[gG]2
+*.[oO][gG][vV]
+*.[vV][oO][bB]
+*.[aA][sS][fF]
+*.[mM][xX][fF]
+*.[fF]4[vV]
