@@ -57,9 +57,9 @@ Use it to test the full pipeline without needing a real meeting recording.
 │               (localhost:8000)                                  │
 │                                                                 │
 │  POST /meetings ──► Save file ──► Create DB row ──► Background  │
-│                                                         │       │
+│                                                          │      │
 │  GET  /meetings ──► Query DB ──► Return list             │      │
-│                                                         │       │
+│                                                          │      │
 │  GET  /meetings/{id} ──► Query DB ──► Return detail      │      │
 │                                                         ▼       │
 │                                           ┌─────────────────┐   │
