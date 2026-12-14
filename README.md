@@ -56,28 +56,28 @@ Use it to test the full pipeline without needing a real meeting recording.
 │                      FastAPI Backend                            │
 │               (localhost:8000)                                  │
 │                                                                 │
-│  POST /meetings ──► Save file ──► Create DB row ──► Background │
+│  POST /meetings ──► Save file ──► Create DB row ──► Background  │
 │                                                         │       │
-│  GET  /meetings ──► Query DB ──► Return list             │       │
+│  GET  /meetings ──► Query DB ──► Return list             │      │
 │                                                         │       │
-│  GET  /meetings/{id} ──► Query DB ──► Return detail      │       │
+│  GET  /meetings/{id} ──► Query DB ──► Return detail      │      │
 │                                                         ▼       │
-│                                           ┌─────────────────┐  │
-│                                           │ Background Task │  │
-│                                           │ ┌─────────────┐ │  │
-│                                           │ │   Whisper   │ │  │
-│                                           │ │ (local ASR) │ │  │
-│                                           │ └──────┬──────┘ │  │
-│                                           │        │ text   │  │
-│                                           │        ▼        │  │
-│                                           │ ┌─────────────┐ │  │
-│                                           │ │   Gemini    │ │  │
-│                                           │ │  (Google)   │ │  │
-│                                           │ └──────┬──────┘ │  │
-│                                           │        │ JSON   │  │
-│                                           │        ▼        │  │
-│                                           │   SQLite DB     │  │
-│                                           └─────────────────┘  │
+│                                           ┌─────────────────┐   │
+│                                           │ Background Task │   │
+│                                           │ ┌─────────────┐ │   │
+│                                           │ │   Whisper   │ │   │
+│                                           │ │ (local ASR) │ │   │
+│                                           │ └──────┬──────┘ │   │
+│                                           │        │ text   │   │
+│                                           │        ▼        │   │
+│                                           │ ┌─────────────┐ │   │
+│                                           │ │   Gemini    │ │   │
+│                                           │ │  (Google)   │ │   │
+│                                           │ └──────┬──────┘ │   │
+│                                           │        │ JSON   │   │
+│                                           │        ▼        │   │
+│                                           │   SQLite DB     │   │
+│                                           └─────────────────┘   │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
